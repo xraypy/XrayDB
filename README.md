@@ -1,10 +1,12 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24606405.svg)](https://doi.org/10.5281/zenodo.24606405)
+[![Version](https://img.shields.io/pypi/v/xraydb.svg)](https://pypi.org/project/xraydb)
+[![Downloads](https://img.shields.io/pypi/dm/xraydb.svg)](https://pypistats.org/packages/xraydb)
+
+
 [![Test on Ubuntu](https://github.com/xraypy/XrayDB/actions/workflows/test-ubuntu.yml/badge.svg)](https://github.com/xraypy/XrayDB/actions/workflows/test-ubuntu.yml)
 [![Test on macOS](https://github.com/xraypy/XrayDB/actions/workflows/test-macos.yml/badge.svg)](https://github.com/xraypy/XrayDB/actions/workflows/test-macos.yml)
 [![Test on Windows](https://github.com/xraypy/XrayDB/actions/workflows/test-windows.yml/badge.svg)](https://github.com/xraypy/XrayDB/actions/workflows/test-windows.yml)
 
-[![Version](https://img.shields.io/pypi/v/xraydb.svg)](https://pypi.org/project/xraydb)
-[![Downloads](https://img.shields.io/pypi/dm/xraydb.svg)](https://pypistats.org/packages/xraydb)
 
 ## XrayDB
 
